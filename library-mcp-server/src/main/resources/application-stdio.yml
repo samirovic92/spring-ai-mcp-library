@@ -1,0 +1,15 @@
+# STDIO profile: stdout must carry only JSON-RPC messages.
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+  ai:
+    mcp:
+      server:
+        stdio: true
+
+logging:
+  pattern:
+    console:
+  file:
+    name: ./library-mcp-server.log
